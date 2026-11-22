@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://bhc4xnnea370a"]
+
+[ext_resource type="PackedScene" uid="uid://f70nfkc1837r" path="res://Scenes/etage_0.tscn" id="1_tumq0"]
+[ext_resource type="PackedScene" uid="uid://cwjod1fxla224" path="res://Scenes/gui.tscn" id="2_8c0lf"]
+[ext_resource type="PackedScene" uid="uid://bu6hposcuyen6" path="res://Scenes/pepper.tscn" id="2_k5f4k"]
+[ext_resource type="PackedScene" uid="uid://fujrykuiibdl" path="res://Scenes/player.tscn" id="3_6phgx"]
+[ext_resource type="PackedScene" uid="uid://dty5k0v35jh1g" path="res://Scenes/escalier.tscn" id="4_81xng"]
+[ext_resource type="PackedScene" uid="uid://cojocx1gam1jv" path="res://Scenes/sous_sol_1.tscn" id="4_wqkje"]
+[ext_resource type="PackedScene" uid="uid://fwd626fppewd" path="res://Scenes/nao.tscn" id="6_0f350"]
+[ext_resource type="PackedScene" uid="uid://du2jco3doaaxd" path="res://Scenes/meubles.tscn" id="8_754fn"]
+
+[node name="Level" type="Node3D" unique_id=129150085]
+
+[node name="Eclairage_sous_sol" type="OmniLight3D" parent="." unique_id=1695669813]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.43309, 0)
+omni_range = 20.0
+
+[node name="Eclairage_etage" type="OmniLight3D" parent="." unique_id=279299894]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 18.312157, 0)
+light_energy = 5.0
+omni_range = 20.0
+
+[node name="Player" parent="." unique_id=1054418694 instance=ExtResource("3_6phgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1616802, -11.679376)
+
+[node name="GUI" parent="Player" unique_id=1506386373 instance=ExtResource("2_8c0lf")]
+transform = Transform3D(-0.999767, 0, 0.021586958, 0, 1, 0, -0.021586958, 0, -0.999767, 0, 5.8769913, 11.679376)
+
+[node name="Escalier" parent="." unique_id=222825302 instance=ExtResource("4_81xng")]
+transform = Transform3D(-4.3711385e-08, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, -4.3711385e-08, 10.953991, 0.30368423, 0.17860413)
+script = null
+
+[node name="Escalier2" parent="." unique_id=1143605715 instance=ExtResource("4_81xng")]
+transform = Transform3D(-4.3711385e-08, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, -4.3711385e-08, -10.863636, 0.30368423, -0.02823639)
+script = null
+
+[node name="Plateforme_sous_sol" parent="." unique_id=1673906751 instance=ExtResource("4_wqkje")]
+collision_mask = 30
+script = null
+
+[node name="Plateforme_etage_0" parent="." unique_id=1634776530 instance=ExtResource("1_tumq0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 14.229748, -0.09305)
+collision_mask = 30
+script = null
+
+[node name="Pepper" parent="." unique_id=259116536 instance=ExtResource("2_k5f4k")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2.7977257, 3.574625, 1.2091217)
+
+[node name="Nao" parent="." unique_id=720585605 instance=ExtResource("6_0f350")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.411625, 3.8086047, 0)
+
+[node name="Meubles" parent="." unique_id=884876449 instance=ExtResource("8_754fn")]
+transform = Transform3D(-0.99998564, 0, -0.005355897, 0, 1, 0, 0.005355897, 0, -0.99998564, -1.3332443, 0, 15.877704)
+
+[connection signal="body_entered" from="Pepper" to="Player" method="_on_pepper_body_entered"]
+[connection signal="body_entered" from="Nao" to="Player" method="_on_nao_body_entered"]
+
+[editable path="Player"]

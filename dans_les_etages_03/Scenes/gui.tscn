@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cwjod1fxla224"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_pe210"]
+size = Vector3(6.340332, 1, 0.26293945)
+
+[sub_resource type="SystemFont" id="SystemFont_qyd3e"]
+subpixel_positioning = 0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mr1e5"]
+size = Vector3(6.319397, 1, 0.26324463)
+
+[node name="GUI" type="StaticBody3D" unique_id=1587317132]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1135139900]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.010498047, 0, -0.00783205)
+mesh = SubResource("BoxMesh_pe210")
+
+[node name="Compteur" type="Label3D" parent="MeshInstance3D" unique_id=1902623138]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.15376806)
+pixel_size = 0.015
+modulate = Color(0, 0, 0, 1)
+text = "Score
+"
+font = SubResource("SystemFont_qyd3e")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=363942800]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.010345459, 0, -0.0077209473)
+shape = SubResource("BoxShape3D_mr1e5")

@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://fujrykuiibdl"]
+
+[ext_resource type="Script" uid="uid://d0ebqy703t5ie" path="res://Scripts/player.gd" id="1_v0iea"]
+[ext_resource type="Texture2D" uid="uid://cb6gehlbnoo52" path="res://Textures/Pepper_model10b_silhouette.png" id="2_6t5aa"]
+[ext_resource type="Script" uid="uid://bnmn40381av6t" path="res://Scripts/camera_follow.gd" id="2_cvnsp"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_wqkje"]
+size = Vector3(2.4, 6, 0.4)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vgqql"]
+transparency = 1
+albedo_texture = ExtResource("2_6t5aa")
+uv1_scale = Vector3(0.23, 0.145, 0.15)
+uv1_offset = Vector3(0.475, -0.505, 0)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 2.1435485
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pe210"]
+size = Vector3(2.7059064, 5.7983007, 0.53472656)
+
+[node name="Player" type="CharacterBody3D" unique_id=1054418694]
+collision_layer = 2
+collision_mask = 29
+script = ExtResource("1_v0iea")
+
+[node name="Pivot" type="Node3D" parent="." unique_id=80099892]
+
+[node name="Corps" type="MeshInstance3D" parent="Pivot" unique_id=1611767316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0051812595, -0.045995593, -0.031784065)
+layers = 4
+mesh = SubResource("BoxMesh_wqkje")
+surface_material_override/0 = SubResource("StandardMaterial3D_vgqql")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=269210631]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.021867543, 0.07308966, -0.016891688)
+shape = SubResource("BoxShape3D_pe210")
+
+[node name="Target" type="Node3D" parent="." unique_id=984411213]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7772408, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Target" unique_id=1683762343]
+transform = Transform3D(-1, 8.379102e-09, -8.70203e-08, 0, 0.9953962, 0.09584575, 8.742278e-08, 0.09584575, -0.9953962, 0, 5.283269, -13.702263)
+current = true
+script = ExtResource("2_cvnsp")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=135754950]
