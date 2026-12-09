@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bu6hposcuyen6"]
+
+[ext_resource type="Script" uid="uid://d4aj8ddm5gdkk" path="res://Scripts/pepper.gd" id="1_pydkg"]
+[ext_resource type="PackedScene" uid="uid://b6sg70o34xkhy" path="res://Modeles/Pepper_model13_pose.glb" id="2_pydkg"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_pe210"]
+radius = 1.3232422
+height = 6.1186523
+
+[node name="Pepper" type="RigidBody3D" unique_id=259116536]
+collision_layer = 4
+collision_mask = 27
+contact_monitor = true
+max_contacts_reported = 5
+script = ExtResource("1_pydkg")
+metadata/_custom_type_script = "uid://d4aj8ddm5gdkk"
+
+[node name="Pepper_model13_pose" parent="." unique_id=1745366682 instance=ExtResource("2_pydkg")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, -3.087315, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2146692918]
+shape = SubResource("CapsuleShape3D_pe210")

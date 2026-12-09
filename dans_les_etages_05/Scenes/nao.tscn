@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://fwd626fppewd"]
+
+[ext_resource type="Script" uid="uid://ccf7yt7jgkqig" path="res://Scripts/nao.gd" id="1_48n3k"]
+[ext_resource type="Texture2D" uid="uid://pkvqrt868p13" path="res://Textures/nao.png" id="2_48n3k"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_6t5aa"]
+size = Vector3(5.7983007, 6.733, 0.569)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_aevvs"]
+transparency = 1
+albedo_texture = ExtResource("2_48n3k")
+uv1_scale = Vector3(0.14, 0.14, 0.14)
+uv1_offset = Vector3(0.48, 0.49, 0)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 1.9318724
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vgqql"]
+size = Vector3(5.889496, 6.594357, 0.52664185)
+
+[node name="Nao" type="RigidBody3D" unique_id=720585605]
+collision_layer = 8
+collision_mask = 23
+contact_monitor = true
+max_contacts_reported = 5
+script = ExtResource("1_48n3k")
+metadata/_custom_type_script = "uid://d4aj8ddm5gdkk"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=548548352]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.034155488, 0.000100242905, 0.010353088)
+mesh = SubResource("BoxMesh_6t5aa")
+surface_material_override/0 = SubResource("StandardMaterial3D_aevvs")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=56139012]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.034089684, 0.07943094, -0.02108407)
+shape = SubResource("BoxShape3D_vgqql")

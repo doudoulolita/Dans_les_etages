@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://fujrykuiibdl"]
+
+[ext_resource type="Script" uid="uid://d0ebqy703t5ie" path="res://Scripts/player.gd" id="1_v0iea"]
+[ext_resource type="Texture2D" uid="uid://d1ct58d6lha6w" path="res://Textures/pepper_model13_pose_N.png" id="2_6t5aa"]
+[ext_resource type="Script" uid="uid://bnmn40381av6t" path="res://Scripts/camera_follow.gd" id="2_cvnsp"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_wqkje"]
+size = Vector3(2.690559, 5.434862, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6t5aa"]
+transparency = 1
+cull_mode = 2
+albedo_texture = ExtResource("2_6t5aa")
+uv1_scale = Vector3(2.15, 2.02, 2.15)
+uv1_offset = Vector3(-1.295, 0, 0)
+texture_repeat = false
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pe210"]
+size = Vector3(2.7059064, 5.4340725, 0.53472656)
+
+[node name="Player" type="CharacterBody3D" unique_id=1054418694]
+collision_layer = 2
+collision_mask = 29
+script = ExtResource("1_v0iea")
+
+[node name="Pivot" type="Node3D" parent="." unique_id=80099892]
+
+[node name="Corps" type="MeshInstance3D" parent="Pivot" unique_id=1611767316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.028149992, -0.11003494, -0.009445198)
+layers = 4
+mesh = SubResource("BoxMesh_wqkje")
+surface_material_override/0 = SubResource("StandardMaterial3D_6t5aa")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=269210631]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.021867543, -0.109024465, -0.016891688)
+shape = SubResource("BoxShape3D_pe210")
+
+[node name="Target" type="Node3D" parent="." unique_id=984411213]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7772408, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Target" unique_id=1683762343]
+transform = Transform3D(-1, 8.379102e-09, -8.70203e-08, 0, 0.9953962, 0.09584575, 8.742278e-08, 0.09584575, -0.9953962, 0, 5.283269, -13.702263)
+current = true
+script = ExtResource("2_cvnsp")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=135754950]

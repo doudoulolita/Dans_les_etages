@@ -1,0 +1,17 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1792777028
+export_presets.cfg::TextFile::-1::1792767985::0::1::::<><><>0<>0<><>::
+icon.svg::CompressedTexture2D::9172363557376784754::1789855026::1789855035::1::::<><><>0<>0<>6e99648916c4ea9e1d5955308cd73f89<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://Scenes/::1792776523
+box.tscn::PackedScene::3854645835939467945::1789863436::0::1::::<><><>0<>0<><>::uid://d4aj8ddm5gdkk::::res://Scripts/box.gd
+camera_follow.gd::GDScript::3324490650837861701::1792772673::0::1::::<>Camera3D<><>0<>0<><>::
+escalier.tscn::PackedScene::8544235860858686974::1789858789::0::1::::<><><>0<>0<><>::uid://cjgw056lnk8yo::::res://Scripts/escalier.gd
+etage_0.tscn::PackedScene::418545724651740969::1790556250::0::1::::<><><>0<>0<><>::uid://ceg4r7hsct6a::::res://Scripts/plateforme.gd
+level.tscn::PackedScene::2883673913786376690::1792771106::0::1::::<><><>0<>0<><>::uid://f70nfkc1837r::::res://Scenes/etage_0.tscn<>uid://bu6hposcuyen6::::res://Scenes/box.tscn<>uid://fujrykuiibdl::::res://Scenes/player.tscn<>uid://dty5k0v35jh1g::::res://Scenes/escalier.tscn<>uid://cojocx1gam1jv::::res://Scenes/sous_sol_1.tscn
+player.tscn::PackedScene::392809861630801333::1792776523::0::1::::<><><>0<>0<><>::uid://d0ebqy703t5ie::::res://Scripts/player.gd<>uid://bnmn40381av6t::::res://Scenes/camera_follow.gd
+sous_sol_1.tscn::PackedScene::5774919436066816463::1790554405::0::1::::<><><>0<>0<><>::uid://ceg4r7hsct6a::::res://Scripts/plateforme.gd
+::res://Scripts/::1792776485
+box.gd::GDScript::9195344063506020538::1789865388::0::1::::Box<>RigidBody3D<><>0<>0<><>::
+escalier.gd::GDScript::5418309269448372098::1789861165::0::1::::Escalier<>RigidBody3D<><>0<>0<><>::
+plateforme.gd::GDScript::149052230945042042::1789861171::0::1::::Plateforme<>StaticBody3D<><>0<>0<><>::
+player.gd::GDScript::8922331253909826180::1792776485::0::1::::Player<>CharacterBody3D<><>0<>0<><>::
