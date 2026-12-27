@@ -2,20 +2,21 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dwnhq26yjb547"
-path.s3tc="res://.godot/imported/Pepper_model13_pose_Tête Base Color.png-c4d980b48a36df5bc1257fb7f67c5690.s3tc.ctex"
+uid="uid://buwwej6j7kvao"
+path.s3tc="res://.godot/imported/Pepper_model13_pose_ecran_pepper.jpg-b4386963e1aa5e9c71ff82c7cc29f664.s3tc.ctex"
+path.etc2="res://.godot/imported/Pepper_model13_pose_ecran_pepper.jpg-b4386963e1aa5e9c71ff82c7cc29f664.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "4000688ab34c297d53e635a93725138f"
+"md5": "e98d64ad6801adbf747d538cb01e6b00"
 }
 
 [deps]
 
-source_file="res://Modeles/Pepper_model13_pose_Tête Base Color.png"
-dest_files=["res://.godot/imported/Pepper_model13_pose_Tête Base Color.png-c4d980b48a36df5bc1257fb7f67c5690.s3tc.ctex"]
+source_file="res://Modeles/Pepper_model13_pose_ecran_pepper.jpg"
+dest_files=["res://.godot/imported/Pepper_model13_pose_ecran_pepper.jpg-b4386963e1aa5e9c71ff82c7cc29f664.s3tc.ctex", "res://.godot/imported/Pepper_model13_pose_ecran_pepper.jpg-b4386963e1aa5e9c71ff82c7cc29f664.etc2.ctex"]
 
 [params]
 

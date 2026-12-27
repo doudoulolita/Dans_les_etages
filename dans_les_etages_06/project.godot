@@ -10,13 +10,15 @@ config_version=5
 
 [application]
 
-config/name="dans_les_etages_05"
+config/name="dans_les_etages_06"
 run/main_scene="uid://bhc4xnnea370a"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
 [display]
 
+window/size/viewport_width=1920
+window/size/viewport_height=1080
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
@@ -26,7 +28,7 @@ project/assembly_name="dans_les_etages"
 
 [editor]
 
-movie_writer/movie_file="/home/laurence/Vidéos/tests_godot/godot_tests_3D/dans_les_etages/dans_les_etages_04.avi"
+movie_writer/movie_file="/home/laurence/Vidéos/tests_godot/godot_tests_3D/dans_les_etages/dans_les_etages_06.avi"
 
 [input]
 
@@ -55,6 +57,16 @@ walk_down={
 "events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":4194322,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
 ]
 }
+touch={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":82,"key_label":0,"unicode":114,"location":0,"echo":false,"script":null)
+]
+}
+clic={
+"deadzone": 0.2,
+"events": [Object(InputEventMouseButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"button_mask":1,"position":Vector2(53, 19),"global_position":Vector2(62, 67),"factor":1.0,"button_index":1,"canceled":false,"pressed":true,"double_click":false,"script":null)
+]
+}
 
 [layer_names]
 
@@ -71,3 +83,4 @@ walk_down={
 [rendering]
 
 rendering_device/driver.windows="d3d12"
+textures/vram_compression/import_etc2_astc=true

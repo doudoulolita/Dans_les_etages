@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://c03b2cgli6b1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pe210"]
+size = Vector3(1.963, 1.0731387, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_pe210"]
+size = Vector3(1.9468384, 1.0491638, 0.19158936)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mr1e5"]
+albedo_color = Color(0.29411766, 0.29411766, 0.5019608, 1)
+
+[node name="Carte" type="CharacterBody3D" unique_id=1779287729]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2505703, 0, 0)
+collision_layer = 32
+collision_mask = 223
+
+[node name="Area_carte" type="Area3D" parent="." unique_id=509582030]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0049881935, -0.3085535, 0.13113403)
+collision_layer = 32
+collision_mask = 223
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Area_carte" unique_id=73043744]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0058288574, -0.019811928, -0.13113403)
+shape = SubResource("BoxShape3D_pe210")
+
+[node name="Carte" type="MeshInstance3D" parent="." unique_id=1978581587]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0049881935, -0.3085535, 0.13113403)
+layers = 32
+mesh = SubResource("BoxMesh_pe210")
+surface_material_override/0 = SubResource("StandardMaterial3D_mr1e5")
+
+[node name="Label_carte" type="Label3D" parent="Carte" unique_id=335922971]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.046152353, -0.024692446, 0.1237967)
+layers = 32
+text = "2022"
+font_size = 100
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=950339762]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.036797285, -0.3058359, 0.00025081635)
+shape = SubResource("BoxShape3D_pe210")
+
+[node name="Area_carte2" type="Area3D" parent="." unique_id=486516529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.681991, -0.3085535, 0.13113403)
+collision_layer = 32
+collision_mask = 223
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Area_carte2" unique_id=1563428377]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0058288574, -0.019811928, -0.13113403)
+shape = SubResource("BoxShape3D_pe210")
+
+[node name="Carte2" type="MeshInstance3D" parent="." unique_id=814153530]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.681991, -0.3085535, 0.13113403)
+layers = 32
+mesh = SubResource("BoxMesh_pe210")
+surface_material_override/0 = SubResource("StandardMaterial3D_mr1e5")
+
+[node name="Label_carte2" type="Label3D" parent="Carte2" unique_id=1293850180]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.046152353, -0.024692446, 0.1237967)
+layers = 32
+text = "2014
+"
+font_size = 100
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=27271520]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.7138004, -0.3058359, 0.00025081635)
+shape = SubResource("BoxShape3D_pe210")

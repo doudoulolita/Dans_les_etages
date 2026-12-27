@@ -1,13 +1,12 @@
-extends RigidBody3D
+extends CharacterBody3D
 
 @onready var player = get_parent().get_node("Player")
+@onready var count = get_parent().get_node("GUI/MeshInstance3D/Compteur") as Label3D
+
 
 func _ready():
-	print("Nao script")
+	pass
 	
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:	
-	if(player.score < 0):
-		print(player.score)
-		print("perdu")
-		set_linear_velocity(Vector3(10,0,0))
+	pass
