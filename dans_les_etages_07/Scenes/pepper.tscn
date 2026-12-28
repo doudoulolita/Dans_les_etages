@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://uybjumdb1cad"]
+
+[ext_resource type="Script" uid="uid://cbx3bknyyta1b" path="res://Scripts/pepper.gd" id="1_pydkg"]
+[ext_resource type="PackedScene" uid="uid://b6sg70o34xkhy" path="res://Modeles/Pepper_model13_pose.glb" id="2_nthcs"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vgqql"]
+size = Vector3(1.0096124, 2.0960884, 0.6930881)
+
+[sub_resource type="BoxMesh" id="BoxMesh_thhbj"]
+size = Vector3(0.37701416, 0.20819703, 0.001)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4ancb"]
+albedo_color = Color(0.69135714, 0.69135666, 0.69135696, 1)
+
+[node name="Pepper" type="CharacterBody3D" unique_id=1121037036]
+collision_layer = 4
+collision_mask = 251
+platform_floor_layers = 4294967041
+platform_wall_layers = 1
+script = ExtResource("1_pydkg")
+
+[node name="Area_pepper" type="Area3D" parent="." unique_id=1578149433]
+collision_layer = 4
+collision_mask = 251
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Area_pepper" unique_id=594166792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.024821699, 0.9941124, -0.022331357)
+shape = SubResource("BoxShape3D_vgqql")
+
+[node name="Pepper_model13_pose" parent="." unique_id=461661436 instance=ExtResource("2_nthcs")]
+
+[node name="Pancarte_robot_V" type="MeshInstance3D" parent="Pepper_model13_pose" unique_id=733291985]
+transform = Transform3D(1, 0, 0, 0, 0.9530837, 0.30270702, 0, -0.30270702, 0.9530837, 9.1552734e-05, 1.4959066, 0.14975938)
+layers = 4
+mesh = SubResource("BoxMesh_thhbj")
+surface_material_override/0 = SubResource("StandardMaterial3D_4ancb")
+
+[node name="Texte_robot_V" type="Label3D" parent="Pepper_model13_pose/Pancarte_robot_V" unique_id=877709059]
+transform = Transform3D(1, 0, 0, 0, 0.99999964, -2.9802322e-08, 0, 2.9802322e-08, 0.99999964, 0, 0.0021473467, 0.0041461885)
+layers = 4
+text = "Je suis
+Pepper,
+créée en 2014"
+font_size = 10
+outline_size = 0
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=1191912686]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.040305495, 1.7299682, -0.07373652)
+visible = false
+shape = SubResource("BoxShape3D_vgqql")

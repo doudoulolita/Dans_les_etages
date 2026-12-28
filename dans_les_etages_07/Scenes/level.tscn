@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://bhc4xnnea370a"]
+
+[ext_resource type="PackedScene" uid="uid://f70nfkc1837r" path="res://Scenes/etage_0.tscn" id="1_tumq0"]
+[ext_resource type="PackedScene" uid="uid://fujrykuiibdl" path="res://Scenes/player.tscn" id="3_6phgx"]
+[ext_resource type="PackedScene" uid="uid://dty5k0v35jh1g" path="res://Scenes/escalier.tscn" id="4_81xng"]
+[ext_resource type="PackedScene" uid="uid://cojocx1gam1jv" path="res://Scenes/sous_sol_1.tscn" id="4_wqkje"]
+[ext_resource type="PackedScene" uid="uid://fwd626fppewd" path="res://Scenes/nao.tscn" id="6_0f350"]
+[ext_resource type="PackedScene" uid="uid://uybjumdb1cad" path="res://Scenes/pepper.tscn" id="7_bvt00"]
+[ext_resource type="PackedScene" uid="uid://du2jco3doaaxd" path="res://Scenes/meubles.tscn" id="8_754fn"]
+[ext_resource type="PackedScene" uid="uid://cwjod1fxla224" path="res://Scenes/gui.tscn" id="8_bvt00"]
+[ext_resource type="PackedScene" uid="uid://c03b2cgli6b1" path="res://Scenes/carte.tscn" id="9_bvt00"]
+
+[node name="Level" type="Node3D" unique_id=129150085]
+
+[node name="GUI" parent="." unique_id=1587317132 instance=ExtResource("8_bvt00")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 10.811443, -0.09305)
+
+[node name="Eclairage_sous_sol" type="OmniLight3D" parent="." unique_id=1695669813]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.43309, 0)
+omni_range = 20.0
+
+[node name="Eclairage_etage" type="OmniLight3D" parent="." unique_id=279299894]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 18.312157, 0)
+light_energy = 5.0
+omni_range = 20.0
+
+[node name="Escalier" parent="." unique_id=222825302 instance=ExtResource("4_81xng")]
+transform = Transform3D(-4.3711385e-08, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, -4.3711385e-08, 10.953991, 0.30368423, 0.17860413)
+collision_mask = 254
+
+[node name="Escalier2" parent="." unique_id=1143605715 instance=ExtResource("4_81xng")]
+transform = Transform3D(-4.3711385e-08, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, -4.3711385e-08, -10.863636, 0.30368423, -0.02823639)
+collision_mask = 254
+
+[node name="Plateforme_sous_sol" parent="." unique_id=1673906751 instance=ExtResource("4_wqkje")]
+collision_mask = 254
+
+[node name="Plateforme_etage_0" parent="." unique_id=1634776530 instance=ExtResource("1_tumq0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 14.229748, -0.09305)
+visible = false
+collision_mask = 254
+
+[node name="Meubles" parent="." unique_id=884876449 instance=ExtResource("8_754fn")]
+transform = Transform3D(-0.99998564, 0, -0.005355897, 0, 1, 0, 0.005355897, 0, -0.99998564, -1.3332443, 0, 15.877704)
+collision_mask = 239
+
+[node name="Player" parent="." unique_id=1054418694 instance=ExtResource("3_6phgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.117848, 0)
+
+[node name="OmniLight3D" parent="Player" index="3" unique_id=135754950]
+layers = 2
+
+[node name="Corps" parent="Player/Pivot" parent_id_path=PackedInt32Array(1054418694, 80099892) index="0" unique_id=1611767316]
+layers = 2
+
+[node name="Pepper" parent="." unique_id=1121037036 instance=ExtResource("7_bvt00")]
+transform = Transform3D(-2.4136314, 0, -1.7816801, 0, 3, 0, 1.7816801, 0, -2.4136314, 14.292755, 0.44629502, 5.210061)
+
+[node name="Nao" parent="." unique_id=959995089 instance=ExtResource("6_0f350")]
+transform = Transform3D(0.8352432, 0, -0.5498806, 0, 1, 0, 0.5498806, 0, 0.8352432, -15.788577, 3.3447657, 6.0900025)
+
+[node name="Carte" parent="." unique_id=1779287729 instance=ExtResource("9_bvt00")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 1.9157143, 7.4887056, 2.8413777)
+
+[connection signal="body_entered" from="Pepper/Area_pepper" to="Player" method="_on_area_pepper_body_entered"]
+[connection signal="body_entered" from="Nao/Area_nao" to="Player" method="_on_area_nao_body_entered"]
+[connection signal="body_entered" from="Carte/Area_carte" to="Player" method="_on_area_carte_body_entered"]
+[connection signal="body_entered" from="Carte/Area_carte2" to="Player" method="_on_area_carte_2_body_entered"]
+[connection signal="body_entered" from="Carte/Area_carte3" to="Player" method="_on_area_carte_3_body_entered"]
+
+[editable path="GUI"]
+[editable path="Player"]
+[editable path="Pepper"]
+[editable path="Nao"]
+[editable path="Carte"]

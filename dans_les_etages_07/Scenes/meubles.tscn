@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://du2jco3doaaxd"]
+
+[ext_resource type="PackedScene" uid="uid://c7wutndmbbfos" path="res://Modeles/chaise_01b.glb" id="1_x5lya"]
+[ext_resource type="PackedScene" uid="uid://cu5bi7dusrtmx" path="res://Modeles/table_01.glb" id="2_7128r"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pe210"]
+size = Vector3(7.685791, 4.047455, 4.456665)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mr1e5"]
+size = Vector3(2.9785767, 2.9560547, 3.3424072)
+
+[node name="Meubles" type="RigidBody3D" unique_id=884876449]
+collision_layer = 16
+collision_mask = 15
+
+[node name="chaise_01b" parent="." unique_id=694746014 instance=ExtResource("1_x5lya")]
+
+[node name="table_01" parent="chaise_01b" unique_id=625985178 instance=ExtResource("2_7128r")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1886207696]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.03527832, 2.0353851, -0.026550293)
+shape = SubResource("BoxShape3D_pe210")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=700483953]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.021575928, 1.4213867, -4.312683)
+shape = SubResource("BoxShape3D_mr1e5")
