@@ -22,9 +22,12 @@ mesh = SubResource("BoxMesh_pe210")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.15376806)
 pixel_size = 0.015
 modulate = Color(0, 0, 0, 1)
-text = "Touche R sur robot
+text = "Clic sur les robots
+Saut sur les cartes
 "
 font = SubResource("SystemFont_qyd3e")
+font_size = 25
+outline_size = 2
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=363942800]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.010345459, 0, -0.0077209473)
