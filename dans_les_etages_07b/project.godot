@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="dans_les_etages_06"
+config/name="dans_les_etages_07b"
 run/main_scene="uid://bhc4xnnea370a"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
